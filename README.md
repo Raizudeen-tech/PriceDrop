@@ -2,6 +2,12 @@
 
 An Android price tracker built with Jetpack Compose and Material 3 that monitors product pages in the background and notifies you on price drops, target price hits, and stock changes.
 
+## Screenshots
+
+| Watchlist | Track Product | Settings |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/watchlist.jpg" alt="PriceDrop Watchlist screen" width="260" /> | <img src="docs/screenshots/track-product.jpg" alt="PriceDrop Track Product screen" width="260" /> | <img src="docs/screenshots/settings.jpg" alt="PriceDrop Settings screen" width="260" /> |
+
 ## Features
 
 - **Multi-store auto-extraction**: Built-in extractors and short-link resolution for Flipkart, Amazon, Myntra, Ajio, Meesho, Nykaa, Croma, Tata CLiQ, and Reliance Digital.
